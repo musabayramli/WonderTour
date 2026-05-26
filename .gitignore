@@ -1,0 +1,38 @@
+# ── Node.js ──
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.npm
+
+# ── Build çıxışları ──
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# ── Tailwind / PostCSS ──
+css/output.css
+
+# ── Environment ──
+.env
+.env.local
+.env.*.local
+
+# ── OS faylları ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor ──
+.vscode/
+.idea/
+*.suo
+*.swp
+*.swo
+
+# ── Log faylları ──
+logs/
+*.log
